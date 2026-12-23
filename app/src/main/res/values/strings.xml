@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">WebCloner AI</string>
+    <string name="pro_badge">PRO</string>
+    <string name="pro_dialog_title">PRO Feature</string>
+    <string name="pro_dialog_message">This is a PRO feature. bKash: 01719359646, Price: 150 BDT</string>
+    <string name="bkash_number">01719359646</string>
+    <string name="pro_price">150 BDT</string>
+    <string name="nav_whatsapp">WhatsApp</string>
+    <string name="nav_web">Web</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_apps">Apps</string>
+    <string name="drawer_settings">Settings</string>
+    <string name="drawer_faq">FAQ</string>
+    <string name="drawer_share">Share</string>
+    <string name="drawer_go_premium">Go Premium</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_close">Close</string>
+    <string name="action_open">Open</string>
+    <string name="action_info">Info</string>
+    <string name="action_back">Back</string>
+    <string name="action_reload">Reload</string>
+    <string name="action_menu">Open navigation menu</string>
+    <string name="share_app_subject">Try WebCloner AI</string>
+    <string name="share_app_text">Check out WebCloner AI — manage multiple isolated WhatsApp Web, social web apps, AI chat sessions, and handy messaging tools with zero ads.</string>
+    <string name="cd_premium_hero">Abstract layered browser windows illustration representing WebCloner AI Pro</string>
+</resources>

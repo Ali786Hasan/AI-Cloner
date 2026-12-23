@@ -1,0 +1,6 @@
+{
+  "name": "WebCloner AI",
+  "description": "Multi-session WebView hub for WhatsApp, social web apps, AI assistants, messaging utilities, and installed app management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
